@@ -18,5 +18,7 @@
     "jev:check": "node scripts/jev-validate.mjs --check",
     "jev:report": "node scripts/jev-validate.mjs --report",
     "jev:eval": "node scripts/jev-eval.mjs"
-  }
+  },
+  "license": "(MIT AND CC-BY-4.0)",
+  "author": "Sam Rogers (https://sam-rogers.com/)"
 }

@@ -63,7 +63,14 @@ for (const f of files) {
   for (const [re, what] of bad) if (re.test(t)) fail(`docs/${f}: ${what}`);
 }
 
-// 6. Version shown on the page matches package.json major.minor
+// 6. License files and credit on the page
+for (const f of ["LICENSE", "LICENSE-SPEC", "CITATION.cff"]) {
+  if (!existsSync(join(ROOT, f))) fail(`${f} missing`);
+}
+if (!html.includes('rel="license"')) fail("page has no license link");
+if (!/Earth Temporal Standard,&rdquo; sam-rogers\.com, March 21, 2021/.test(html)) fail("page Cite as doesn't credit the 2021 original");
+
+// 7. Version shown on the page matches package.json major.minor
 const pkg = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8"));
 const mm = pkg.version.split(".").slice(0, 2).join(".");
 if (!new RegExp(`converter v${mm.replace(".", "\\.")}(?![0-9])`).test(html)) fail(`page footer doesn't show v${mm}`);

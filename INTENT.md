@@ -8,7 +8,7 @@ ETS writes time as a signed count of whole seconds in base 60, continuing the se
 
 ## Why it exists
 
-It's the working half of the 2024 post "Quit Screwing with Time" (https://sam-rogers.com/quit-screwing-with-time): something people can play with, not a reform proposal. Success is readership, not citations.
+Sam first published ETS as "Earth Temporal Standard" on sam-rogers.com on 2021-03-21 (units then named span and spread; archived at https://web.archive.org/web/20210510181113/https://sam-rogers.com/earth-temporal-standard), then revised it as the 2024 post "Quit Screwing with Time" (https://sam-rogers.com/quit-screwing-with-time). This repo is the working half of that post: something people can play with, not a reform proposal. Success is readership, not citations.
 
 ## Design invariants
 
@@ -37,7 +37,6 @@ None. `~/Git/agentic-time` (human time bands for agent interfaces) is the lead p
 
 - No `CNAME`: served at snapsynapse.github.io until a domain is chosen.
 - No `llms.txt`: the page isn't promoted as an agent-facing surface.
-- No `LICENSE` yet: owner decision pending before the repo goes public.
 
 ## Open items
 
@@ -47,6 +46,12 @@ None. `~/Git/agentic-time` (human time bands for agent interfaces) is the lead p
 - Upload `imgs/og.png` as the GitHub social preview (Settings, General). GitHub has no API for it.
 
 ## Changelog
+
+### 2026-12-08: split license and citation
+
+- Code under MIT (`LICENSE`); the standard, documentation, page text and images under CC BY 4.0 (`LICENSE-SPEC`). NC rejected: it adds no credit and deters reuse.
+- Credit runs to the 2021 original post, found in the Wayback Machine, with the 2024 essay as the revision. `CITATION.cff` carries both.
+- Copyright can't require credit for the idea itself; priority dates, the citation file and the unit names do that work.
 
 ### 2026-12-08: toy page v0.1 goes ahead
 

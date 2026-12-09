@@ -95,3 +95,15 @@ TypeSafe's Jev model gives a second opinion on the place-to-zone table and on wo
 | Sub-second places | None. Whole seconds only |
 | Display width | Six places (GG:TT:CC:HH:MM:SS) on the page; more when needed |
 | Local rhythm | Out of scope. The place only decides which instant a local time means |
+
+## Cite as
+
+Sam Rogers, "Earth Temporal Standard," sam-rogers.com, March 21, 2021. Archived: https://web.archive.org/web/20210510181113/https://sam-rogers.com/earth-temporal-standard
+
+Revised as: Sam Rogers, "Quit Screwing with Time," March 10, 2024. https://sam-rogers.com/quit-screwing-with-time
+
+`CITATION.cff` carries the same citation in machine-readable form.
+
+## License
+
+Split by what's licensed. Code (`ets.py`, `docs/*.js`, scripts, tests) is MIT: see `LICENSE`. The standard itself (the place ladder and the names cyclet, tempora and generation), the documentation, the page text and the images are CC BY 4.0: see `LICENSE-SPEC`. Reuse under CC BY 4.0 needs credit, a link to the license, and a note of any changes. The scope list at the end of `LICENSE` says which files fall under which license.

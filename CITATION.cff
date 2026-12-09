@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use or discuss the Earth Temporal Standard, please cite the 2021 post that first published it. The standard and documentation are CC BY 4.0; code is MIT."
+title: "Earth Temporal Standard (ETS) converter"
+type: software
+authors:
+  - given-names: "Sam"
+    family-names: "Rogers"
+    website: "https://sam-rogers.com/"
+abstract: "Earth Temporal Standard (ETS) writes time as whole seconds in base 60, continuing the seconds, minutes and hours ladder upward as cyclets (60 hours), tempora (150 days) and generations (9,000 days). This repository holds a reference Python converter and a static converter page. Split license: the standard and documentation under CC BY 4.0, code under MIT."
+version: 0.1.0
+date-released: "2026-12-08"
+url: "https://snapsynapse.github.io/earth-temporal-standard/"
+repository-code: "https://github.com/snapsynapse/earth-temporal-standard"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - time
+  - base 60
+  - sexagesimal
+  - timekeeping
+  - time zones
+preferred-citation:
+  type: blog
+  title: "Earth Temporal Standard"
+  authors:
+    - given-names: "Sam"
+      family-names: "Rogers"
+      website: "https://sam-rogers.com/"
+  date-published: "2021-03-21"
+  year: 2021
+  url: "https://web.archive.org/web/20210510181113/https://sam-rogers.com/earth-temporal-standard"
+  notes: "Original post at https://sam-rogers.com/earth-temporal-standard, no longer online; archived copy linked. Defined the ladder past the hour with units then named span (60 hours) and spread (60 spans)."
+references:
+  - type: blog
+    title: "Quit Screwing with Time"
+    authors:
+      - given-names: "Sam"
+        family-names: "Rogers"
+        website: "https://sam-rogers.com/"
+    date-published: "2024-03-10"
+    year: 2024
+    url: "https://sam-rogers.com/quit-screwing-with-time"
+    notes: "Revised essay; renamed the units cyclet and tempora and added generation."

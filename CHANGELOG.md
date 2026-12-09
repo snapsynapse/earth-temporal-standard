@@ -12,6 +12,8 @@ All notable changes to this project are recorded here. Format: [Keep a Changelog
 
 ### Added
 
+- Split license: MIT for code (`LICENSE`, with a scope list), CC BY 4.0 for the standard, documentation, page text and images (`LICENSE-SPEC`).
+- `CITATION.cff` and "Cite as" lines in the README and on the page, crediting the original 2021 post "Earth Temporal Standard" (archived) and the 2024 revision.
 - Link-outs to the source essay, Quit Screwing with Time on sam-rogers.com: a byline under the page title, the sidebar, and the footer.
 
 ## [0.1.0] - 2026-12-08
