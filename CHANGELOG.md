@@ -10,6 +10,10 @@ All notable changes to this project are recorded here. Format: [Keep a Changelog
 - robots.txt lists explicit crawler allows, matching the portfolio default.
 - SECURITY.md reporting route fits a private repository.
 
+### Added
+
+- Link-outs to the source essay, Quit Screwing with Time on sam-rogers.com: a byline under the page title, the sidebar, and the footer.
+
 ## [0.1.0] - 2026-12-08
 
 ### Added

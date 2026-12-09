@@ -66,7 +66,7 @@ for (const f of files) {
 // 6. Version shown on the page matches package.json major.minor
 const pkg = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8"));
 const mm = pkg.version.split(".").slice(0, 2).join(".");
-if (!html.includes(`converter v${mm}.`)) fail(`page footer doesn't show v${mm}`);
+if (!new RegExp(`converter v${mm.replace(".", "\\.")}(?![0-9])`).test(html)) fail(`page footer doesn't show v${mm}`);
 const cl = readFileSync(join(ROOT, "CHANGELOG.md"), "utf8");
 if (!cl.includes(`## [${pkg.version}]`)) fail(`CHANGELOG.md has no ${pkg.version} entry`);
 
