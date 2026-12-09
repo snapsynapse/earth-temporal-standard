@@ -1,0 +1,354 @@
+{
+  "generated_by": "scripts/gen_fixtures.py from ets.py",
+  "format": [
+    {
+      "seconds": 0,
+      "places": 5,
+      "ets": "00:00:00:00:00",
+      "explain": "0 seconds (0.0000 days)"
+    },
+    {
+      "seconds": 0,
+      "places": 6,
+      "ets": "00:00:00:00:00:00",
+      "explain": "0 seconds (0.0000 days)"
+    },
+    {
+      "seconds": 1,
+      "places": 5,
+      "ets": "00:00:00:00:01",
+      "explain": "1 second (0.0000 days)"
+    },
+    {
+      "seconds": 1,
+      "places": 6,
+      "ets": "00:00:00:00:00:01",
+      "explain": "1 second (0.0000 days)"
+    },
+    {
+      "seconds": 59,
+      "places": 5,
+      "ets": "00:00:00:00:59",
+      "explain": "59 seconds (0.0007 days)"
+    },
+    {
+      "seconds": 59,
+      "places": 6,
+      "ets": "00:00:00:00:00:59",
+      "explain": "59 seconds (0.0007 days)"
+    },
+    {
+      "seconds": 60,
+      "places": 5,
+      "ets": "00:00:00:01:00",
+      "explain": "1 minute (0.0007 days)"
+    },
+    {
+      "seconds": 60,
+      "places": 6,
+      "ets": "00:00:00:00:01:00",
+      "explain": "1 minute (0.0007 days)"
+    },
+    {
+      "seconds": 61,
+      "places": 5,
+      "ets": "00:00:00:01:01",
+      "explain": "1 minute, 1 second (0.0007 days)"
+    },
+    {
+      "seconds": 61,
+      "places": 6,
+      "ets": "00:00:00:00:01:01",
+      "explain": "1 minute, 1 second (0.0007 days)"
+    },
+    {
+      "seconds": 3599,
+      "places": 5,
+      "ets": "00:00:00:59:59",
+      "explain": "59 minutes, 59 seconds (0.0417 days)"
+    },
+    {
+      "seconds": 3599,
+      "places": 6,
+      "ets": "00:00:00:00:59:59",
+      "explain": "59 minutes, 59 seconds (0.0417 days)"
+    },
+    {
+      "seconds": 3600,
+      "places": 5,
+      "ets": "00:00:01:00:00",
+      "explain": "1 hour (0.0417 days)"
+    },
+    {
+      "seconds": 3600,
+      "places": 6,
+      "ets": "00:00:00:01:00:00",
+      "explain": "1 hour (0.0417 days)"
+    },
+    {
+      "seconds": 86399,
+      "places": 5,
+      "ets": "00:00:23:59:59",
+      "explain": "23 hours, 59 minutes, 59 seconds (1.0000 days)"
+    },
+    {
+      "seconds": 86399,
+      "places": 6,
+      "ets": "00:00:00:23:59:59",
+      "explain": "23 hours, 59 minutes, 59 seconds (1.0000 days)"
+    },
+    {
+      "seconds": 86400,
+      "places": 5,
+      "ets": "00:00:24:00:00",
+      "explain": "24 hours (1.0000 days)"
+    },
+    {
+      "seconds": 86400,
+      "places": 6,
+      "ets": "00:00:00:24:00:00",
+      "explain": "24 hours (1.0000 days)"
+    },
+    {
+      "seconds": 215999,
+      "places": 5,
+      "ets": "00:00:59:59:59",
+      "explain": "59 hours, 59 minutes, 59 seconds (2.5000 days)"
+    },
+    {
+      "seconds": 215999,
+      "places": 6,
+      "ets": "00:00:00:59:59:59",
+      "explain": "59 hours, 59 minutes, 59 seconds (2.5000 days)"
+    },
+    {
+      "seconds": 216000,
+      "places": 5,
+      "ets": "00:01:00:00:00",
+      "explain": "1 cyclet (2.5000 days)"
+    },
+    {
+      "seconds": 216000,
+      "places": 6,
+      "ets": "00:00:01:00:00:00",
+      "explain": "1 cyclet (2.5000 days)"
+    },
+    {
+      "seconds": 12960000,
+      "places": 5,
+      "ets": "01:00:00:00:00",
+      "explain": "1 tempora (150.0000 days)"
+    },
+    {
+      "seconds": 12960000,
+      "places": 6,
+      "ets": "00:01:00:00:00:00",
+      "explain": "1 tempora (150.0000 days)"
+    },
+    {
+      "seconds": 777599999,
+      "places": 5,
+      "ets": "59:59:59:59:59",
+      "explain": "59 tempora, 59 cyclets, 59 hours, 59 minutes, 59 seconds (9,000.0000 days)"
+    },
+    {
+      "seconds": 777599999,
+      "places": 6,
+      "ets": "00:59:59:59:59:59",
+      "explain": "59 tempora, 59 cyclets, 59 hours, 59 minutes, 59 seconds (9,000.0000 days)"
+    },
+    {
+      "seconds": 777600000,
+      "places": 5,
+      "ets": "01:00:00:00:00:00",
+      "explain": "1 generation (9,000.0000 days)"
+    },
+    {
+      "seconds": 777600000,
+      "places": 6,
+      "ets": "01:00:00:00:00:00",
+      "explain": "1 generation (9,000.0000 days)"
+    },
+    {
+      "seconds": 47433600007,
+      "places": 5,
+      "ets": "01:01:00:00:00:00:07",
+      "explain": "1 60^6s, 1 generation, 7 seconds (549,000.0001 days)"
+    },
+    {
+      "seconds": 47433600007,
+      "places": 6,
+      "ets": "01:01:00:00:00:00:07",
+      "explain": "1 60^6s, 1 generation, 7 seconds (549,000.0001 days)"
+    },
+    {
+      "seconds": 108,
+      "places": 5,
+      "ets": "00:00:00:01:48",
+      "explain": "1 minute, 48 seconds (0.0013 days)"
+    },
+    {
+      "seconds": 108,
+      "places": 6,
+      "ets": "00:00:00:00:01:48",
+      "explain": "1 minute, 48 seconds (0.0013 days)"
+    },
+    {
+      "seconds": 1000000000,
+      "places": 5,
+      "ets": "01:17:09:37:46:40",
+      "explain": "1 generation, 17 tempora, 9 cyclets, 37 hours, 46 minutes, 40 seconds (11,574.0741 days)"
+    },
+    {
+      "seconds": 1000000000,
+      "places": 6,
+      "ets": "01:17:09:37:46:40",
+      "explain": "1 generation, 17 tempora, 9 cyclets, 37 hours, 46 minutes, 40 seconds (11,574.0741 days)"
+    },
+    {
+      "seconds": 1710028800,
+      "places": 5,
+      "ets": "02:11:56:48:00:00",
+      "explain": "2 generations, 11 tempora, 56 cyclets, 48 hours (19,792.0000 days)"
+    },
+    {
+      "seconds": 1710028800,
+      "places": 6,
+      "ets": "02:11:56:48:00:00",
+      "explain": "2 generations, 11 tempora, 56 cyclets, 48 hours (19,792.0000 days)"
+    },
+    {
+      "seconds": 2000000000,
+      "places": 5,
+      "ets": "02:34:19:15:33:20",
+      "explain": "2 generations, 34 tempora, 19 cyclets, 15 hours, 33 minutes, 20 seconds (23,148.1481 days)"
+    },
+    {
+      "seconds": 2000000000,
+      "places": 6,
+      "ets": "02:34:19:15:33:20",
+      "explain": "2 generations, 34 tempora, 19 cyclets, 15 hours, 33 minutes, 20 seconds (23,148.1481 days)"
+    },
+    {
+      "seconds": 4102444800,
+      "places": 5,
+      "ets": "05:16:32:48:00:00",
+      "explain": "5 generations, 16 tempora, 32 cyclets, 48 hours (47,482.0000 days)"
+    },
+    {
+      "seconds": 4102444800,
+      "places": 6,
+      "ets": "05:16:32:48:00:00",
+      "explain": "5 generations, 16 tempora, 32 cyclets, 48 hours (47,482.0000 days)"
+    },
+    {
+      "seconds": -1,
+      "places": 5,
+      "ets": "-00:00:00:00:01",
+      "explain": "minus 1 second (0.0000 days)"
+    },
+    {
+      "seconds": -1,
+      "places": 6,
+      "ets": "-00:00:00:00:00:01",
+      "explain": "minus 1 second (0.0000 days)"
+    },
+    {
+      "seconds": -60,
+      "places": 5,
+      "ets": "-00:00:00:01:00",
+      "explain": "minus 1 minute (0.0007 days)"
+    },
+    {
+      "seconds": -60,
+      "places": 6,
+      "ets": "-00:00:00:00:01:00",
+      "explain": "minus 1 minute (0.0007 days)"
+    },
+    {
+      "seconds": -86400,
+      "places": 5,
+      "ets": "-00:00:24:00:00",
+      "explain": "minus 24 hours (1.0000 days)"
+    },
+    {
+      "seconds": -86400,
+      "places": 6,
+      "ets": "-00:00:00:24:00:00",
+      "explain": "minus 24 hours (1.0000 days)"
+    },
+    {
+      "seconds": -12960000,
+      "places": 5,
+      "ets": "-01:00:00:00:00",
+      "explain": "minus 1 tempora (150.0000 days)"
+    },
+    {
+      "seconds": -12960000,
+      "places": 6,
+      "ets": "-00:01:00:00:00:00",
+      "explain": "minus 1 tempora (150.0000 days)"
+    },
+    {
+      "seconds": -6106017600,
+      "places": 5,
+      "ets": "-07:51:08:36:00:00",
+      "explain": "minus 7 generations, 51 tempora, 8 cyclets, 36 hours (70,671.5000 days)"
+    },
+    {
+      "seconds": -6106017600,
+      "places": 6,
+      "ets": "-07:51:08:36:00:00",
+      "explain": "minus 7 generations, 51 tempora, 8 cyclets, 36 hours (70,671.5000 days)"
+    },
+    {
+      "seconds": 253402300799,
+      "places": 5,
+      "ets": "05:25:52:38:47:59:59",
+      "explain": "5 60^6s, 25 generations, 52 tempora, 38 cyclets, 47 hours, 59 minutes, 59 seconds (2,932,897.0000 days)"
+    },
+    {
+      "seconds": 253402300799,
+      "places": 6,
+      "ets": "05:25:52:38:47:59:59",
+      "explain": "5 60^6s, 25 generations, 52 tempora, 38 cyclets, 47 hours, 59 minutes, 59 seconds (2,932,897.0000 days)"
+    }
+  ],
+  "timestamps": [
+    {
+      "utc": "1970-01-01T00:00:00+00:00",
+      "posix": 0,
+      "ets": "00:00:00:00:00:00"
+    },
+    {
+      "utc": "2024-03-10T00:00:00+00:00",
+      "posix": 1710028800,
+      "ets": "02:11:56:48:00:00"
+    },
+    {
+      "utc": "2025-03-10T12:00:00+00:00",
+      "posix": 1741608000,
+      "ets": "02:14:23:00:00:00"
+    },
+    {
+      "utc": "2040-05-04T00:00:00+00:00",
+      "posix": 2219702400,
+      "ets": "02:51:16:24:00:00"
+    },
+    {
+      "utc": "1776-07-04T12:00:00+00:00",
+      "posix": -6106017600,
+      "ets": "-07:51:08:36:00:00"
+    },
+    {
+      "utc": "0001-01-01T00:00:00+00:00",
+      "posix": -62135596800,
+      "ets": "-01:19:54:24:48:00:00"
+    },
+    {
+      "utc": "9999-12-31T23:59:59+00:00",
+      "posix": 253402300799,
+      "ets": "05:25:52:38:47:59:59"
+    }
+  ]
+}

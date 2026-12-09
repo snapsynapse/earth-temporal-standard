@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this project are recorded here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-08
+
+### Added
+
+- Static converter page in `docs/` for GitHub Pages: date, time and place to an ETS timestamp, a live ETS clock, a unit table, and a note for local times that daylight saving skips or repeats.
+- `docs/ets.js`, a JavaScript port of `ets.py`, checked against fixtures generated from `ets.py` (`scripts/gen_fixtures.py`, `tests/fixtures.json`).
+- `docs/zone.js`: local wall time in an IANA zone to POSIX seconds through `Intl`, with Temporal-style "compatible" handling of skipped and repeated times.
+- `docs/cities.js`: 189 curated places mapped to IANA zones, plus every runtime zone as a fallback.
+- `scripts/jev-validate.mjs`: optional TypeSafe Jev second opinion on the place table and worked DST cases, with known-wrong control rows. Writes `ops/jev-review.json`. Not part of the build or tests.
+- Jev eval: `evals/jev/labels.json` and `scripts/jev-eval.mjs` score the saved run (accuracy, Brier, hard misses) and gate on control recall; `--check` mode flags a stale run. Method and results in `evals/jev/README.md`.
+- Scripted checks: `scripts/check.mjs` runs tests, fixture freshness, served-site checks and the Jev staleness and eval gates; `--browser` adds `scripts/e2e.mjs` (real-page conversions) and `scripts/a11y.mjs` (axe gate, no critical or serious findings).
+- CI workflow for the hermetic checks and the browser e2e.
+- Hosted-site files: favicon, web manifest, 404 page, robots.txt, sitemap.xml, Open Graph image.
+
+### Changed
+
+- `.gitignore` follows the portfolio baseline.

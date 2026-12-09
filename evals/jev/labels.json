@@ -1,0 +1,25 @@
+{
+  "description": "Expected answers for every question scripts/jev-validate.mjs asks. Used by scripts/jev-eval.mjs to score a saved run. Reviewed 2026-12-08.",
+  "defaults": {
+    "places": {
+      "expected": true,
+      "basis": "Every row in docs/cities.js is believed correct: hand-curated 2026-12-08, zone existence tested in tests/cities.test.mjs, and the three rows Jev was least sure of (Quito, Abu Dhabi, Amman) re-checked by hand against tz database rules. A row later found wrong is fixed in cities.js, not relabeled here."
+    },
+    "controls": {
+      "expected": false,
+      "basis": "Deliberately wrong pairings defined in CONTROLS in scripts/jev-validate.mjs."
+    },
+    "case": {
+      "expected": true,
+      "basis": "Offsets and DST notes are computed from the tz database by docs/zone.js and pinned by tests/zone.test.mjs, so every shown value is correct by construction."
+    }
+  },
+  "overrides": {},
+  "gate": {
+    "description": "Pass conditions for the recorded run. Checked by scripts/jev-eval.mjs --gate. They describe what the run must show for Jev to stay useful as a place-table screen; they don't gate the page.",
+    "min_control_recall": 1.0,
+    "max_place_hard_flags": 0,
+    "hard_flag_below": 0.35,
+    "decision_threshold": 0.5
+  }
+}

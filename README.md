@@ -1,6 +1,6 @@
-# ETS converter
+# Earth Temporal Standard (ETS)
 
-Reference converter for the Earth Temporal Standard (ETS): base-60 places continued past the hour.
+Base-60 time: seconds, minutes and hours, with the same ×60 ladder continued past the hour.
 
 | Place | Unit | Size |
 |---|---|---|
@@ -11,11 +11,30 @@ Reference converter for the Earth Temporal Standard (ETS): base-60 places contin
 | TT | tempora | 60 cyclets (150 days) |
 | GG | generation | 60 tempora (9,000 days, about 24.6 years) |
 
-Higher places continue at x60, unnamed. Values are signed whole seconds, written most significant place first, two digits per place.
+Higher places continue at ×60, unnamed. Values are signed whole seconds, written most significant place first, two digits per place.
+
+This repo holds two things:
+- `docs/`: the converter page, served by GitHub Pages. Date, time and place in, ETS timestamp out. No build step, no dependencies, no network.
+- `ets.py`: the reference converter in Python. The page's JavaScript is checked against it.
+
+## Converter page
+
+Planned URL: https://snapsynapse.github.io/earth-temporal-standard/
+
+Preview locally (any static server works):
+```bash
+python3 -m http.server 8765 --directory docs
+```
+Then open http://127.0.0.1:8765/.
+
+How it works:
+- `docs/zone.js` turns a local date and time in an IANA zone into an instant, using the browser's time zone database. A time that daylight saving skips is moved forward by the gap; a time it repeats uses the first occurrence. The page says when either happens.
+- `docs/ets.js` formats that instant as seconds since 1970-01-01 UTC in base 60.
+- `docs/cities.js` is a hand-curated list of 189 places. Any IANA zone name also works.
+
+## Python converter
 
 Standard library only. Python 3.9+.
-
-## Use
 
 Duration between two datetimes (no offset means UTC):
 ```bash
@@ -33,17 +52,46 @@ Break a value into named units:
 ```bash
 python3 ets.py explain 02:26:12:00:00
 ```
-Tests, including the corrected examples from the 2024 post:
+
+## Checks
+
+All scripted checks, hermetic (no network, browser or key):
 ```bash
-python3 -m unittest test_ets.py
+npm run check
+```
+Adds the browser end-to-end check and the accessibility gate (needs Puppeteer and the a11y-audit scanner):
+```bash
+npm run check:browser
 ```
 
-## Open questions
+| Check | Script | What it proves |
+|---|---|---|
+| JavaScript tests | `tests/*.test.mjs` | `docs/ets.js` matches `ets.py`; DST gaps and overlaps; place table zones exist |
+| Python tests | `test_ets.py` | Reference converter and the corrected blog examples |
+| Parity fixtures fresh | `scripts/gen_fixtures.py --check` | `tests/fixtures.json` still matches `ets.py` |
+| Served site | `scripts/check-site.mjs` | Hosted files present, one canonical URL, OG image 1200x630, no network calls or storage in `docs/` |
+| Jev run not stale | `scripts/jev-validate.mjs --check` | The committed Jev answers still describe the current data and questions |
+| Jev eval gate | `scripts/jev-eval.mjs --gate` | The recorded run caught every control and hard-missed no real place |
+| Browser e2e | `scripts/e2e.mjs` | The real page converts 7 cases correctly, rejects unknown places, serves 404 |
+| Accessibility gate | `scripts/a11y.mjs` | axe finds no critical or serious issues on the page or 404 |
 
-These are spec decisions, not code decisions. The converter takes a default for each so it can run.
+CI (`.github/workflows/ci.yml`) runs the hermetic checks and the browser e2e. The accessibility gate runs locally, since its scanner lives in the a11y-audit skill.
 
-1. Epoch. The default is the POSIX epoch (1970-01-01T00:00:00Z) for interoperability. The 2024 post measured from its own publish date. A standard needs exactly one.
-2. Time scale. POSIX time ignores leap seconds, so it isn't pure elapsed time. TAI is pure elapsed time but disagrees with every computer clock by 37 s and counting. Default: POSIX.
-3. Sub-second places. 60 "thirds" per second continues the ladder (Al-Biruni's precedent). It isn't implemented yet.
-4. Display width. Five places (TT:CC:HH:MM:SS) cover durations up to about 24.6 years. Timestamps from 1970 already need six.
-5. Local rhythm. ETS removes time zones from the value, but a cyclet starts at a different local time of day every 2.5 days. Daily life still runs on the sun, so the spec has to say how people refer to "morning."
+After changing `ets.py`, regenerate the parity fixtures:
+```bash
+python3 scripts/gen_fixtures.py
+```
+
+## Jev validation (optional, maintainer only)
+
+TypeSafe's Jev model gives a second opinion on the place-to-zone table and on worked DST cases. It is never part of the page, build or tests; raw answers are committed to `ops/jev-review.json` and scored by `scripts/jev-eval.mjs` against `evals/jev/labels.json`. First-run finding: a good screen for wrong place rows (caught 6 of 6 controls), not informative about DST offsets. Full method, policy and results: [evals/jev/README.md](evals/jev/README.md).
+
+## Spec decisions
+
+| Question | v0.1 answer |
+|---|---|
+| Epoch | POSIX, 1970-01-01T00:00:00Z |
+| Time scale | POSIX: leap seconds ignored, matching computer clocks |
+| Sub-second places | None. Whole seconds only |
+| Display width | Six places (GG:TT:CC:HH:MM:SS) on the page; more when needed |
+| Local rhythm | Out of scope. The place only decides which instant a local time means |

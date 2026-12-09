@@ -1,0 +1,9 @@
+{
+  "name": "Earth Temporal Standard: Base-60 Time Converter",
+  "short_name": "ETS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#14365d",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

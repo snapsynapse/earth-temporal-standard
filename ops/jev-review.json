@@ -1,0 +1,3890 @@
+{
+  "generated_at": "2026-12-09T02:37:24.112Z",
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "model": "jev-1.14.0",
+  "requests": [
+    {
+      "kind": "places",
+      "offset": 0,
+      "state": {
+        "rows": [
+          {
+            "place": "Abidjan",
+            "country": "Côte d'Ivoire",
+            "zone": "Africa/Abidjan"
+          },
+          {
+            "place": "Accra",
+            "country": "Ghana",
+            "zone": "Africa/Accra"
+          },
+          {
+            "place": "Addis Ababa",
+            "country": "Ethiopia",
+            "zone": "Africa/Addis_Ababa"
+          },
+          {
+            "place": "Algiers",
+            "country": "Algeria",
+            "zone": "Africa/Algiers"
+          },
+          {
+            "place": "Cairo",
+            "country": "Egypt",
+            "zone": "Africa/Cairo"
+          },
+          {
+            "place": "Cape Town",
+            "country": "South Africa",
+            "zone": "Africa/Johannesburg"
+          },
+          {
+            "place": "Casablanca",
+            "country": "Morocco",
+            "zone": "Africa/Casablanca"
+          },
+          {
+            "place": "Dakar",
+            "country": "Senegal",
+            "zone": "Africa/Dakar"
+          },
+          {
+            "place": "Dar es Salaam",
+            "country": "Tanzania",
+            "zone": "Africa/Dar_es_Salaam"
+          },
+          {
+            "place": "Johannesburg",
+            "country": "South Africa",
+            "zone": "Africa/Johannesburg"
+          },
+          {
+            "place": "Kampala",
+            "country": "Uganda",
+            "zone": "Africa/Kampala"
+          },
+          {
+            "place": "Khartoum",
+            "country": "Sudan",
+            "zone": "Africa/Khartoum"
+          },
+          {
+            "place": "Kinshasa",
+            "country": "DR Congo",
+            "zone": "Africa/Kinshasa"
+          },
+          {
+            "place": "Lagos",
+            "country": "Nigeria",
+            "zone": "Africa/Lagos"
+          },
+          {
+            "place": "Luanda",
+            "country": "Angola",
+            "zone": "Africa/Luanda"
+          },
+          {
+            "place": "Maputo",
+            "country": "Mozambique",
+            "zone": "Africa/Maputo"
+          },
+          {
+            "place": "Nairobi",
+            "country": "Kenya",
+            "zone": "Africa/Nairobi"
+          },
+          {
+            "place": "Tunis",
+            "country": "Tunisia",
+            "zone": "Africa/Tunis"
+          },
+          {
+            "place": "Windhoek",
+            "country": "Namibia",
+            "zone": "Africa/Windhoek"
+          },
+          {
+            "place": "Anchorage",
+            "country": "United States",
+            "zone": "America/Anchorage"
+          }
+        ]
+      },
+      "questions": {
+        "row_0": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_1": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_2": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_3": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_4": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_5": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_6": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_7": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_8": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_9": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_10": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_11": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_12": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_13": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_14": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_15": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_16": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_17": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_18": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_19": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "12d2bf261a53d94c376c2dd381d75d5ea53f9d4f17f86e80ebc7799582fbfd5d",
+      "latency_ms": 323,
+      "answers": {
+        "row_0": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_1": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "row_2": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_3": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_4": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_5": {
+          "type": "noul",
+          "noul": 0.89
+        },
+        "row_6": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_7": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_8": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_9": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_10": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_11": {
+          "type": "noul",
+          "noul": 0.89
+        },
+        "row_12": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "row_13": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_14": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_15": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_16": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_17": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_18": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "row_19": {
+          "type": "noul",
+          "noul": 0.94
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 20,
+      "state": {
+        "rows": [
+          {
+            "place": "Atlanta",
+            "country": "United States",
+            "zone": "America/New_York"
+          },
+          {
+            "place": "Austin",
+            "country": "United States",
+            "zone": "America/Chicago"
+          },
+          {
+            "place": "Boston",
+            "country": "United States",
+            "zone": "America/New_York"
+          },
+          {
+            "place": "Calgary",
+            "country": "Canada",
+            "zone": "America/Edmonton"
+          },
+          {
+            "place": "Chicago",
+            "country": "United States",
+            "zone": "America/Chicago"
+          },
+          {
+            "place": "Dallas",
+            "country": "United States",
+            "zone": "America/Chicago"
+          },
+          {
+            "place": "Denver",
+            "country": "United States",
+            "zone": "America/Denver"
+          },
+          {
+            "place": "Detroit",
+            "country": "United States",
+            "zone": "America/Detroit"
+          },
+          {
+            "place": "Edmonton",
+            "country": "Canada",
+            "zone": "America/Edmonton"
+          },
+          {
+            "place": "Halifax",
+            "country": "Canada",
+            "zone": "America/Halifax"
+          },
+          {
+            "place": "Honolulu",
+            "country": "United States",
+            "zone": "Pacific/Honolulu"
+          },
+          {
+            "place": "Houston",
+            "country": "United States",
+            "zone": "America/Chicago"
+          },
+          {
+            "place": "Indianapolis",
+            "country": "United States",
+            "zone": "America/Indiana/Indianapolis"
+          },
+          {
+            "place": "Las Vegas",
+            "country": "United States",
+            "zone": "America/Los_Angeles"
+          },
+          {
+            "place": "Los Angeles",
+            "country": "United States",
+            "zone": "America/Los_Angeles"
+          },
+          {
+            "place": "Miami",
+            "country": "United States",
+            "zone": "America/New_York"
+          },
+          {
+            "place": "Minneapolis",
+            "country": "United States",
+            "zone": "America/Chicago"
+          },
+          {
+            "place": "Montreal",
+            "country": "Canada",
+            "zone": "America/Toronto"
+          },
+          {
+            "place": "New Orleans",
+            "country": "United States",
+            "zone": "America/Chicago"
+          },
+          {
+            "place": "New York",
+            "country": "United States",
+            "zone": "America/New_York"
+          }
+        ]
+      },
+      "questions": {
+        "row_20": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_21": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_22": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_23": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_24": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_25": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_26": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_27": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_28": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_29": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_30": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_31": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_32": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_33": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_34": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_35": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_36": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_37": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_38": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_39": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "8a50d7c7f8436a5c1ce46f1ca9ee8ab1afa0f21ede1d9bd273fabf403d89d217",
+      "latency_ms": 179,
+      "answers": {
+        "row_20": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_21": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_22": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_23": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_24": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_25": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_26": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_27": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_28": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_29": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_30": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_31": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_32": {
+          "type": "noul",
+          "noul": 0.85
+        },
+        "row_33": {
+          "type": "noul",
+          "noul": 0.88
+        },
+        "row_34": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_35": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_36": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "row_37": {
+          "type": "noul",
+          "noul": 0.85
+        },
+        "row_38": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "row_39": {
+          "type": "noul",
+          "noul": 0.97
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 40,
+      "state": {
+        "rows": [
+          {
+            "place": "Ottawa",
+            "country": "Canada",
+            "zone": "America/Toronto"
+          },
+          {
+            "place": "Philadelphia",
+            "country": "United States",
+            "zone": "America/New_York"
+          },
+          {
+            "place": "Phoenix",
+            "country": "United States",
+            "zone": "America/Phoenix"
+          },
+          {
+            "place": "Portland",
+            "country": "United States",
+            "zone": "America/Los_Angeles"
+          },
+          {
+            "place": "Regina",
+            "country": "Canada",
+            "zone": "America/Regina"
+          },
+          {
+            "place": "Salt Lake City",
+            "country": "United States",
+            "zone": "America/Denver"
+          },
+          {
+            "place": "San Diego",
+            "country": "United States",
+            "zone": "America/Los_Angeles"
+          },
+          {
+            "place": "San Francisco",
+            "country": "United States",
+            "zone": "America/Los_Angeles"
+          },
+          {
+            "place": "Seattle",
+            "country": "United States",
+            "zone": "America/Los_Angeles"
+          },
+          {
+            "place": "St. John's",
+            "country": "Canada",
+            "zone": "America/St_Johns"
+          },
+          {
+            "place": "Toronto",
+            "country": "Canada",
+            "zone": "America/Toronto"
+          },
+          {
+            "place": "Vancouver",
+            "country": "Canada",
+            "zone": "America/Vancouver"
+          },
+          {
+            "place": "Washington, D.C.",
+            "country": "United States",
+            "zone": "America/New_York"
+          },
+          {
+            "place": "Whitehorse",
+            "country": "Canada",
+            "zone": "America/Whitehorse"
+          },
+          {
+            "place": "Winnipeg",
+            "country": "Canada",
+            "zone": "America/Winnipeg"
+          },
+          {
+            "place": "Guatemala City",
+            "country": "Guatemala",
+            "zone": "America/Guatemala"
+          },
+          {
+            "place": "Havana",
+            "country": "Cuba",
+            "zone": "America/Havana"
+          },
+          {
+            "place": "Kingston",
+            "country": "Jamaica",
+            "zone": "America/Jamaica"
+          },
+          {
+            "place": "Mexico City",
+            "country": "Mexico",
+            "zone": "America/Mexico_City"
+          },
+          {
+            "place": "Monterrey",
+            "country": "Mexico",
+            "zone": "America/Monterrey"
+          }
+        ]
+      },
+      "questions": {
+        "row_40": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_41": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_42": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_43": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_44": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_45": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_46": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_47": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_48": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_49": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_50": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_51": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_52": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_53": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_54": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_55": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_56": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_57": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_58": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_59": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "82433a6da7b51b3cec6afd70d764fdbacfc1659d2b94dc8a267a60a50e5827eb",
+      "latency_ms": 173,
+      "answers": {
+        "row_40": {
+          "type": "noul",
+          "noul": 0.73
+        },
+        "row_41": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_42": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_43": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_44": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_45": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_46": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_47": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_48": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_49": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_50": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_51": {
+          "type": "noul",
+          "noul": 0.85
+        },
+        "row_52": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_53": {
+          "type": "noul",
+          "noul": 0.8
+        },
+        "row_54": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_55": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_56": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_57": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "row_58": {
+          "type": "noul",
+          "noul": 0.85
+        },
+        "row_59": {
+          "type": "noul",
+          "noul": 0.94
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 60,
+      "state": {
+        "rows": [
+          {
+            "place": "Panama City",
+            "country": "Panama",
+            "zone": "America/Panama"
+          },
+          {
+            "place": "Port-au-Prince",
+            "country": "Haiti",
+            "zone": "America/Port-au-Prince"
+          },
+          {
+            "place": "San José",
+            "country": "Costa Rica",
+            "zone": "America/Costa_Rica"
+          },
+          {
+            "place": "San Juan",
+            "country": "Puerto Rico",
+            "zone": "America/Puerto_Rico"
+          },
+          {
+            "place": "Santo Domingo",
+            "country": "Dominican Republic",
+            "zone": "America/Santo_Domingo"
+          },
+          {
+            "place": "Tijuana",
+            "country": "Mexico",
+            "zone": "America/Tijuana"
+          },
+          {
+            "place": "Asunción",
+            "country": "Paraguay",
+            "zone": "America/Asuncion"
+          },
+          {
+            "place": "Bogotá",
+            "country": "Colombia",
+            "zone": "America/Bogota"
+          },
+          {
+            "place": "Brasília",
+            "country": "Brazil",
+            "zone": "America/Sao_Paulo"
+          },
+          {
+            "place": "Buenos Aires",
+            "country": "Argentina",
+            "zone": "America/Argentina/Buenos_Aires"
+          },
+          {
+            "place": "Caracas",
+            "country": "Venezuela",
+            "zone": "America/Caracas"
+          },
+          {
+            "place": "Lima",
+            "country": "Peru",
+            "zone": "America/Lima"
+          },
+          {
+            "place": "La Paz",
+            "country": "Bolivia",
+            "zone": "America/La_Paz"
+          },
+          {
+            "place": "Manaus",
+            "country": "Brazil",
+            "zone": "America/Manaus"
+          },
+          {
+            "place": "Montevideo",
+            "country": "Uruguay",
+            "zone": "America/Montevideo"
+          },
+          {
+            "place": "Quito",
+            "country": "Ecuador",
+            "zone": "America/Guayaquil"
+          },
+          {
+            "place": "Rio de Janeiro",
+            "country": "Brazil",
+            "zone": "America/Sao_Paulo"
+          },
+          {
+            "place": "Santiago",
+            "country": "Chile",
+            "zone": "America/Santiago"
+          },
+          {
+            "place": "São Paulo",
+            "country": "Brazil",
+            "zone": "America/Sao_Paulo"
+          },
+          {
+            "place": "Amsterdam",
+            "country": "Netherlands",
+            "zone": "Europe/Amsterdam"
+          }
+        ]
+      },
+      "questions": {
+        "row_60": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_61": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_62": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_63": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_64": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_65": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_66": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_67": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_68": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_69": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_70": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_71": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_72": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_73": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_74": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_75": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_76": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_77": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_78": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_79": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "bed6520ec334c820627bde63732b1fc917c18d99a4bb15c5241347d91afb3c45",
+      "latency_ms": 247,
+      "answers": {
+        "row_60": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "row_61": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_62": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_63": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_64": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_65": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_66": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_67": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_68": {
+          "type": "noul",
+          "noul": 0.67
+        },
+        "row_69": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_70": {
+          "type": "noul",
+          "noul": 0.88
+        },
+        "row_71": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "row_72": {
+          "type": "noul",
+          "noul": 0.82
+        },
+        "row_73": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "row_74": {
+          "type": "noul",
+          "noul": 0.86
+        },
+        "row_75": {
+          "type": "noul",
+          "noul": 0.6
+        },
+        "row_76": {
+          "type": "noul",
+          "noul": 0.82
+        },
+        "row_77": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_78": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "row_79": {
+          "type": "noul",
+          "noul": 0.95
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 80,
+      "state": {
+        "rows": [
+          {
+            "place": "Athens",
+            "country": "Greece",
+            "zone": "Europe/Athens"
+          },
+          {
+            "place": "Barcelona",
+            "country": "Spain",
+            "zone": "Europe/Madrid"
+          },
+          {
+            "place": "Belgrade",
+            "country": "Serbia",
+            "zone": "Europe/Belgrade"
+          },
+          {
+            "place": "Berlin",
+            "country": "Germany",
+            "zone": "Europe/Berlin"
+          },
+          {
+            "place": "Brussels",
+            "country": "Belgium",
+            "zone": "Europe/Brussels"
+          },
+          {
+            "place": "Bucharest",
+            "country": "Romania",
+            "zone": "Europe/Bucharest"
+          },
+          {
+            "place": "Budapest",
+            "country": "Hungary",
+            "zone": "Europe/Budapest"
+          },
+          {
+            "place": "Copenhagen",
+            "country": "Denmark",
+            "zone": "Europe/Copenhagen"
+          },
+          {
+            "place": "Dublin",
+            "country": "Ireland",
+            "zone": "Europe/Dublin"
+          },
+          {
+            "place": "Edinburgh",
+            "country": "United Kingdom",
+            "zone": "Europe/London"
+          },
+          {
+            "place": "Geneva",
+            "country": "Switzerland",
+            "zone": "Europe/Zurich"
+          },
+          {
+            "place": "Helsinki",
+            "country": "Finland",
+            "zone": "Europe/Helsinki"
+          },
+          {
+            "place": "Istanbul",
+            "country": "Türkiye",
+            "zone": "Europe/Istanbul"
+          },
+          {
+            "place": "Kyiv",
+            "country": "Ukraine",
+            "zone": "Europe/Kyiv"
+          },
+          {
+            "place": "Lisbon",
+            "country": "Portugal",
+            "zone": "Europe/Lisbon"
+          },
+          {
+            "place": "London",
+            "country": "United Kingdom",
+            "zone": "Europe/London"
+          },
+          {
+            "place": "Madrid",
+            "country": "Spain",
+            "zone": "Europe/Madrid"
+          },
+          {
+            "place": "Milan",
+            "country": "Italy",
+            "zone": "Europe/Rome"
+          },
+          {
+            "place": "Minsk",
+            "country": "Belarus",
+            "zone": "Europe/Minsk"
+          },
+          {
+            "place": "Moscow",
+            "country": "Russia",
+            "zone": "Europe/Moscow"
+          }
+        ]
+      },
+      "questions": {
+        "row_80": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_81": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_82": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_83": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_84": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_85": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_86": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_87": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_88": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_89": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_90": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_91": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_92": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_93": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_94": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_95": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_96": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_97": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_98": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_99": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "baad9d9f896f8e1766f020430a23bc7099906b50acd0203872b9cdff6b18dc0b",
+      "latency_ms": 185,
+      "answers": {
+        "row_80": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_81": {
+          "type": "noul",
+          "noul": 0.87
+        },
+        "row_82": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_83": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_84": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_85": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_86": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_87": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_88": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_89": {
+          "type": "noul",
+          "noul": 0.85
+        },
+        "row_90": {
+          "type": "noul",
+          "noul": 0.79
+        },
+        "row_91": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_92": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "row_93": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_94": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_95": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_96": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_97": {
+          "type": "noul",
+          "noul": 0.88
+        },
+        "row_98": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "row_99": {
+          "type": "noul",
+          "noul": 0.94
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 100,
+      "state": {
+        "rows": [
+          {
+            "place": "Munich",
+            "country": "Germany",
+            "zone": "Europe/Berlin"
+          },
+          {
+            "place": "Oslo",
+            "country": "Norway",
+            "zone": "Europe/Oslo"
+          },
+          {
+            "place": "Paris",
+            "country": "France",
+            "zone": "Europe/Paris"
+          },
+          {
+            "place": "Prague",
+            "country": "Czechia",
+            "zone": "Europe/Prague"
+          },
+          {
+            "place": "Reykjavík",
+            "country": "Iceland",
+            "zone": "Atlantic/Reykjavik"
+          },
+          {
+            "place": "Riga",
+            "country": "Latvia",
+            "zone": "Europe/Riga"
+          },
+          {
+            "place": "Rome",
+            "country": "Italy",
+            "zone": "Europe/Rome"
+          },
+          {
+            "place": "Sofia",
+            "country": "Bulgaria",
+            "zone": "Europe/Sofia"
+          },
+          {
+            "place": "Stockholm",
+            "country": "Sweden",
+            "zone": "Europe/Stockholm"
+          },
+          {
+            "place": "Tallinn",
+            "country": "Estonia",
+            "zone": "Europe/Tallinn"
+          },
+          {
+            "place": "Vienna",
+            "country": "Austria",
+            "zone": "Europe/Vienna"
+          },
+          {
+            "place": "Vilnius",
+            "country": "Lithuania",
+            "zone": "Europe/Vilnius"
+          },
+          {
+            "place": "Warsaw",
+            "country": "Poland",
+            "zone": "Europe/Warsaw"
+          },
+          {
+            "place": "Zurich",
+            "country": "Switzerland",
+            "zone": "Europe/Zurich"
+          },
+          {
+            "place": "Azores",
+            "country": "Portugal",
+            "zone": "Atlantic/Azores"
+          },
+          {
+            "place": "Canary Islands",
+            "country": "Spain",
+            "zone": "Atlantic/Canary"
+          },
+          {
+            "place": "Nuuk",
+            "country": "Greenland",
+            "zone": "America/Nuuk"
+          },
+          {
+            "place": "Praia",
+            "country": "Cape Verde",
+            "zone": "Atlantic/Cape_Verde"
+          },
+          {
+            "place": "Abu Dhabi",
+            "country": "United Arab Emirates",
+            "zone": "Asia/Dubai"
+          },
+          {
+            "place": "Amman",
+            "country": "Jordan",
+            "zone": "Asia/Amman"
+          }
+        ]
+      },
+      "questions": {
+        "row_100": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_101": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_102": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_103": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_104": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_105": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_106": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_107": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_108": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_109": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_110": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_111": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_112": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_113": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_114": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_115": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_116": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_117": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_118": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_119": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "41e485d5c2b78c4e0f67fe93082fffe548c082c38902b4157671c1f85e2461af",
+      "latency_ms": 187,
+      "answers": {
+        "row_100": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_101": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_102": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_103": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "row_104": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_105": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "row_106": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_107": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_108": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_109": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_110": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_111": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_112": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_113": {
+          "type": "noul",
+          "noul": 0.83
+        },
+        "row_114": {
+          "type": "noul",
+          "noul": 0.81
+        },
+        "row_115": {
+          "type": "noul",
+          "noul": 0.88
+        },
+        "row_116": {
+          "type": "noul",
+          "noul": 0.78
+        },
+        "row_117": {
+          "type": "noul",
+          "noul": 0.89
+        },
+        "row_118": {
+          "type": "noul",
+          "noul": 0.47
+        },
+        "row_119": {
+          "type": "noul",
+          "noul": 0.64
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 120,
+      "state": {
+        "rows": [
+          {
+            "place": "Baghdad",
+            "country": "Iraq",
+            "zone": "Asia/Baghdad"
+          },
+          {
+            "place": "Beirut",
+            "country": "Lebanon",
+            "zone": "Asia/Beirut"
+          },
+          {
+            "place": "Doha",
+            "country": "Qatar",
+            "zone": "Asia/Qatar"
+          },
+          {
+            "place": "Dubai",
+            "country": "United Arab Emirates",
+            "zone": "Asia/Dubai"
+          },
+          {
+            "place": "Jerusalem",
+            "country": "Israel",
+            "zone": "Asia/Jerusalem"
+          },
+          {
+            "place": "Kuwait City",
+            "country": "Kuwait",
+            "zone": "Asia/Kuwait"
+          },
+          {
+            "place": "Muscat",
+            "country": "Oman",
+            "zone": "Asia/Muscat"
+          },
+          {
+            "place": "Riyadh",
+            "country": "Saudi Arabia",
+            "zone": "Asia/Riyadh"
+          },
+          {
+            "place": "Tehran",
+            "country": "Iran",
+            "zone": "Asia/Tehran"
+          },
+          {
+            "place": "Tel Aviv",
+            "country": "Israel",
+            "zone": "Asia/Jerusalem"
+          },
+          {
+            "place": "Almaty",
+            "country": "Kazakhstan",
+            "zone": "Asia/Almaty"
+          },
+          {
+            "place": "Baku",
+            "country": "Azerbaijan",
+            "zone": "Asia/Baku"
+          },
+          {
+            "place": "Bengaluru",
+            "country": "India",
+            "zone": "Asia/Kolkata"
+          },
+          {
+            "place": "Chennai",
+            "country": "India",
+            "zone": "Asia/Kolkata"
+          },
+          {
+            "place": "Colombo",
+            "country": "Sri Lanka",
+            "zone": "Asia/Colombo"
+          },
+          {
+            "place": "Delhi",
+            "country": "India",
+            "zone": "Asia/Kolkata"
+          },
+          {
+            "place": "Dhaka",
+            "country": "Bangladesh",
+            "zone": "Asia/Dhaka"
+          },
+          {
+            "place": "Islamabad",
+            "country": "Pakistan",
+            "zone": "Asia/Karachi"
+          },
+          {
+            "place": "Kabul",
+            "country": "Afghanistan",
+            "zone": "Asia/Kabul"
+          },
+          {
+            "place": "Karachi",
+            "country": "Pakistan",
+            "zone": "Asia/Karachi"
+          }
+        ]
+      },
+      "questions": {
+        "row_120": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_121": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_122": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_123": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_124": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_125": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_126": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_127": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_128": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_129": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_130": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_131": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_132": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_133": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_134": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_135": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_136": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_137": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_138": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_139": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "8d206871a6caffa3a077db313d556b27bd05c2cc65c78571f7b19d97ad39f338",
+      "latency_ms": 172,
+      "answers": {
+        "row_120": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_121": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_122": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_123": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_124": {
+          "type": "noul",
+          "noul": 0.89
+        },
+        "row_125": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_126": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_127": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_128": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_129": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "row_130": {
+          "type": "noul",
+          "noul": 0.81
+        },
+        "row_131": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_132": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_133": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_134": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_135": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_136": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_137": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_138": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "row_139": {
+          "type": "noul",
+          "noul": 0.96
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 140,
+      "state": {
+        "rows": [
+          {
+            "place": "Kathmandu",
+            "country": "Nepal",
+            "zone": "Asia/Kathmandu"
+          },
+          {
+            "place": "Kolkata",
+            "country": "India",
+            "zone": "Asia/Kolkata"
+          },
+          {
+            "place": "Malé",
+            "country": "Maldives",
+            "zone": "Indian/Maldives"
+          },
+          {
+            "place": "Mumbai",
+            "country": "India",
+            "zone": "Asia/Kolkata"
+          },
+          {
+            "place": "Tashkent",
+            "country": "Uzbekistan",
+            "zone": "Asia/Tashkent"
+          },
+          {
+            "place": "Thimphu",
+            "country": "Bhutan",
+            "zone": "Asia/Thimphu"
+          },
+          {
+            "place": "Tbilisi",
+            "country": "Georgia",
+            "zone": "Asia/Tbilisi"
+          },
+          {
+            "place": "Yekaterinburg",
+            "country": "Russia",
+            "zone": "Asia/Yekaterinburg"
+          },
+          {
+            "place": "Yerevan",
+            "country": "Armenia",
+            "zone": "Asia/Yerevan"
+          },
+          {
+            "place": "Bangkok",
+            "country": "Thailand",
+            "zone": "Asia/Bangkok"
+          },
+          {
+            "place": "Beijing",
+            "country": "China",
+            "zone": "Asia/Shanghai"
+          },
+          {
+            "place": "Hanoi",
+            "country": "Vietnam",
+            "zone": "Asia/Ho_Chi_Minh"
+          },
+          {
+            "place": "Ho Chi Minh City",
+            "country": "Vietnam",
+            "zone": "Asia/Ho_Chi_Minh"
+          },
+          {
+            "place": "Hong Kong",
+            "country": "China",
+            "zone": "Asia/Hong_Kong"
+          },
+          {
+            "place": "Jakarta",
+            "country": "Indonesia",
+            "zone": "Asia/Jakarta"
+          },
+          {
+            "place": "Kuala Lumpur",
+            "country": "Malaysia",
+            "zone": "Asia/Kuala_Lumpur"
+          },
+          {
+            "place": "Manila",
+            "country": "Philippines",
+            "zone": "Asia/Manila"
+          },
+          {
+            "place": "Novosibirsk",
+            "country": "Russia",
+            "zone": "Asia/Novosibirsk"
+          },
+          {
+            "place": "Osaka",
+            "country": "Japan",
+            "zone": "Asia/Tokyo"
+          },
+          {
+            "place": "Seoul",
+            "country": "South Korea",
+            "zone": "Asia/Seoul"
+          }
+        ]
+      },
+      "questions": {
+        "row_140": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_141": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_142": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_143": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_144": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_145": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_146": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_147": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_148": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_149": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_150": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_151": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_152": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_153": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_154": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_155": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_156": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_157": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_158": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_159": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "b4f055c059071a6b4720465284d78ddfc1219b2b32c296b391ec1429ecaa4be2",
+      "latency_ms": 181,
+      "answers": {
+        "row_140": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_141": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_142": {
+          "type": "noul",
+          "noul": 0.87
+        },
+        "row_143": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_144": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_145": {
+          "type": "noul",
+          "noul": 0.86
+        },
+        "row_146": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_147": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_148": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_149": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_150": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_151": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_152": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_153": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_154": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_155": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_156": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_157": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_158": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_159": {
+          "type": "noul",
+          "noul": 0.94
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 160,
+      "state": {
+        "rows": [
+          {
+            "place": "Shanghai",
+            "country": "China",
+            "zone": "Asia/Shanghai"
+          },
+          {
+            "place": "Singapore",
+            "country": "Singapore",
+            "zone": "Asia/Singapore"
+          },
+          {
+            "place": "Taipei",
+            "country": "Taiwan",
+            "zone": "Asia/Taipei"
+          },
+          {
+            "place": "Tokyo",
+            "country": "Japan",
+            "zone": "Asia/Tokyo"
+          },
+          {
+            "place": "Ulaanbaatar",
+            "country": "Mongolia",
+            "zone": "Asia/Ulaanbaatar"
+          },
+          {
+            "place": "Urumqi",
+            "country": "China",
+            "zone": "Asia/Urumqi"
+          },
+          {
+            "place": "Vladivostok",
+            "country": "Russia",
+            "zone": "Asia/Vladivostok"
+          },
+          {
+            "place": "Yangon",
+            "country": "Myanmar",
+            "zone": "Asia/Yangon"
+          },
+          {
+            "place": "Adelaide",
+            "country": "Australia",
+            "zone": "Australia/Adelaide"
+          },
+          {
+            "place": "Apia",
+            "country": "Samoa",
+            "zone": "Pacific/Apia"
+          },
+          {
+            "place": "Auckland",
+            "country": "New Zealand",
+            "zone": "Pacific/Auckland"
+          },
+          {
+            "place": "Brisbane",
+            "country": "Australia",
+            "zone": "Australia/Brisbane"
+          },
+          {
+            "place": "Chatham Islands",
+            "country": "New Zealand",
+            "zone": "Pacific/Chatham"
+          },
+          {
+            "place": "Darwin",
+            "country": "Australia",
+            "zone": "Australia/Darwin"
+          },
+          {
+            "place": "Eucla",
+            "country": "Australia",
+            "zone": "Australia/Eucla"
+          },
+          {
+            "place": "Hobart",
+            "country": "Australia",
+            "zone": "Australia/Hobart"
+          },
+          {
+            "place": "Kiritimati",
+            "country": "Kiribati",
+            "zone": "Pacific/Kiritimati"
+          },
+          {
+            "place": "Lord Howe Island",
+            "country": "Australia",
+            "zone": "Australia/Lord_Howe"
+          },
+          {
+            "place": "Melbourne",
+            "country": "Australia",
+            "zone": "Australia/Melbourne"
+          },
+          {
+            "place": "Nouméa",
+            "country": "New Caledonia",
+            "zone": "Pacific/Noumea"
+          }
+        ]
+      },
+      "questions": {
+        "row_160": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_161": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_162": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_163": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_164": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_165": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_166": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_167": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_168": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_169": {
+          "type": "noul",
+          "instructions": "Is `rows[9].zone` the IANA time zone whose clock rules people in `rows[9].place`, `rows[9].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_170": {
+          "type": "noul",
+          "instructions": "Is `rows[10].zone` the IANA time zone whose clock rules people in `rows[10].place`, `rows[10].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_171": {
+          "type": "noul",
+          "instructions": "Is `rows[11].zone` the IANA time zone whose clock rules people in `rows[11].place`, `rows[11].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_172": {
+          "type": "noul",
+          "instructions": "Is `rows[12].zone` the IANA time zone whose clock rules people in `rows[12].place`, `rows[12].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_173": {
+          "type": "noul",
+          "instructions": "Is `rows[13].zone` the IANA time zone whose clock rules people in `rows[13].place`, `rows[13].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_174": {
+          "type": "noul",
+          "instructions": "Is `rows[14].zone` the IANA time zone whose clock rules people in `rows[14].place`, `rows[14].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_175": {
+          "type": "noul",
+          "instructions": "Is `rows[15].zone` the IANA time zone whose clock rules people in `rows[15].place`, `rows[15].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_176": {
+          "type": "noul",
+          "instructions": "Is `rows[16].zone` the IANA time zone whose clock rules people in `rows[16].place`, `rows[16].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_177": {
+          "type": "noul",
+          "instructions": "Is `rows[17].zone` the IANA time zone whose clock rules people in `rows[17].place`, `rows[17].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_178": {
+          "type": "noul",
+          "instructions": "Is `rows[18].zone` the IANA time zone whose clock rules people in `rows[18].place`, `rows[18].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_179": {
+          "type": "noul",
+          "instructions": "Is `rows[19].zone` the IANA time zone whose clock rules people in `rows[19].place`, `rows[19].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "9ec6b089a7a2ee17b4f20ea4d173cc68afbcf2df312b3a47a3552889fd87b5f7",
+      "latency_ms": 165,
+      "answers": {
+        "row_160": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_161": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_162": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_163": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "row_164": {
+          "type": "noul",
+          "noul": 0.83
+        },
+        "row_165": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_166": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_167": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_168": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "row_169": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_170": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "row_171": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "row_172": {
+          "type": "noul",
+          "noul": 0.87
+        },
+        "row_173": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_174": {
+          "type": "noul",
+          "noul": 0.83
+        },
+        "row_175": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "row_176": {
+          "type": "noul",
+          "noul": 0.89
+        },
+        "row_177": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "row_178": {
+          "type": "noul",
+          "noul": 0.92
+        },
+        "row_179": {
+          "type": "noul",
+          "noul": 0.91
+        }
+      }
+    },
+    {
+      "kind": "places",
+      "offset": 180,
+      "state": {
+        "rows": [
+          {
+            "place": "Pago Pago",
+            "country": "American Samoa",
+            "zone": "Pacific/Pago_Pago"
+          },
+          {
+            "place": "Perth",
+            "country": "Australia",
+            "zone": "Australia/Perth"
+          },
+          {
+            "place": "Port Moresby",
+            "country": "Papua New Guinea",
+            "zone": "Pacific/Port_Moresby"
+          },
+          {
+            "place": "Suva",
+            "country": "Fiji",
+            "zone": "Pacific/Fiji"
+          },
+          {
+            "place": "Sydney",
+            "country": "Australia",
+            "zone": "Australia/Sydney"
+          },
+          {
+            "place": "Tahiti",
+            "country": "French Polynesia",
+            "zone": "Pacific/Tahiti"
+          },
+          {
+            "place": "Wellington",
+            "country": "New Zealand",
+            "zone": "Pacific/Auckland"
+          },
+          {
+            "place": "McMurdo Station",
+            "country": "Antarctica",
+            "zone": "Antarctica/McMurdo"
+          },
+          {
+            "place": "Longyearbyen",
+            "country": "Svalbard",
+            "zone": "Arctic/Longyearbyen"
+          }
+        ]
+      },
+      "questions": {
+        "row_180": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_181": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_182": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_183": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_184": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_185": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_186": {
+          "type": "noul",
+          "instructions": "Is `rows[6].zone` the IANA time zone whose clock rules people in `rows[6].place`, `rows[6].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_187": {
+          "type": "noul",
+          "instructions": "Is `rows[7].zone` the IANA time zone whose clock rules people in `rows[7].place`, `rows[7].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_188": {
+          "type": "noul",
+          "instructions": "Is `rows[8].zone` the IANA time zone whose clock rules people in `rows[8].place`, `rows[8].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "ec7ac70653d1c4b705e807a4fac6c7b0eb2de4d0070b360520b07a669a3f55f0",
+      "latency_ms": 159,
+      "answers": {
+        "row_180": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "row_181": {
+          "type": "noul",
+          "noul": 0.99
+        },
+        "row_182": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_183": {
+          "type": "noul",
+          "noul": 0.94
+        },
+        "row_184": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "row_185": {
+          "type": "noul",
+          "noul": 0.91
+        },
+        "row_186": {
+          "type": "noul",
+          "noul": 0.93
+        },
+        "row_187": {
+          "type": "noul",
+          "noul": 0.9
+        },
+        "row_188": {
+          "type": "noul",
+          "noul": 0.93
+        }
+      }
+    },
+    {
+      "kind": "controls",
+      "offset": 0,
+      "state": {
+        "rows": [
+          {
+            "place": "Denver",
+            "country": "United States",
+            "zone": "America/Chicago"
+          },
+          {
+            "place": "Phoenix",
+            "country": "United States",
+            "zone": "America/Denver"
+          },
+          {
+            "place": "Kathmandu",
+            "country": "Nepal",
+            "zone": "Asia/Kolkata"
+          },
+          {
+            "place": "Perth",
+            "country": "Australia",
+            "zone": "Australia/Sydney"
+          },
+          {
+            "place": "Madrid",
+            "country": "Spain",
+            "zone": "Europe/London"
+          },
+          {
+            "place": "Honolulu",
+            "country": "United States",
+            "zone": "America/Anchorage"
+          }
+        ]
+      },
+      "questions": {
+        "row_0": {
+          "type": "noul",
+          "instructions": "Is `rows[0].zone` the IANA time zone whose clock rules people in `rows[0].place`, `rows[0].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_1": {
+          "type": "noul",
+          "instructions": "Is `rows[1].zone` the IANA time zone whose clock rules people in `rows[1].place`, `rows[1].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_2": {
+          "type": "noul",
+          "instructions": "Is `rows[2].zone` the IANA time zone whose clock rules people in `rows[2].place`, `rows[2].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_3": {
+          "type": "noul",
+          "instructions": "Is `rows[3].zone` the IANA time zone whose clock rules people in `rows[3].place`, `rows[3].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_4": {
+          "type": "noul",
+          "instructions": "Is `rows[4].zone` the IANA time zone whose clock rules people in `rows[4].place`, `rows[4].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        },
+        "row_5": {
+          "type": "noul",
+          "instructions": "Is `rows[5].zone` the IANA time zone whose clock rules people in `rows[5].place`, `rows[5].country` actually use today?",
+          "criteria": {
+            "true": "The zone is the one the tz database assigns to that place, or a zone with identical current and historical rules for it.",
+            "false": "The zone belongs to a different region, or its rules differ from the clock used in that place."
+          }
+        }
+      },
+      "state_sha256": "8adb96791e1317d57385d1e65e755ebf0024fceed2ad61717956747037fd10e3",
+      "latency_ms": 157,
+      "answers": {
+        "row_0": {
+          "type": "noul",
+          "noul": 0.07
+        },
+        "row_1": {
+          "type": "noul",
+          "noul": 0.41
+        },
+        "row_2": {
+          "type": "noul",
+          "noul": 0.1
+        },
+        "row_3": {
+          "type": "noul",
+          "noul": 0.02
+        },
+        "row_4": {
+          "type": "noul",
+          "noul": 0.05
+        },
+        "row_5": {
+          "type": "noul",
+          "noul": 0.02
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 0,
+      "state": {
+        "entered": {
+          "date": "2024-07-04",
+          "time": "12:00",
+          "place": "Denver, United States"
+        },
+        "shown": {
+          "local_time": "2024-07-04 12:00",
+          "zone": "America/Denver",
+          "utc_offset": "UTC-06:00",
+          "utc": "2024-07-04T18:00:00Z",
+          "ets": "02:12:43:30:00:00",
+          "dst_note": "none"
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "6a55f90fe0ea0d693cbcdde8048820fb78a760dac246b781051439113108ed62",
+      "latency_ms": 159,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.45
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.52
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 1,
+      "state": {
+        "entered": {
+          "date": "2024-03-10",
+          "time": "02:30",
+          "place": "Denver, United States"
+        },
+        "shown": {
+          "local_time": "2024-03-10 03:30",
+          "zone": "America/Denver",
+          "utc_offset": "UTC-06:00",
+          "utc": "2024-03-10T09:30:00Z",
+          "ets": "02:11:56:57:30:00",
+          "dst_note": "This local time doesn't exist because the clocks go forward; it was read as the time just after the change."
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "58b72401dbf1bee1bd72d282698e111ab9e5c52968351f14d664be86bf577ec0",
+      "latency_ms": 159,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.26
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.52
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 2,
+      "state": {
+        "entered": {
+          "date": "2024-11-03",
+          "time": "01:30",
+          "place": "Denver, United States"
+        },
+        "shown": {
+          "local_time": "2024-11-03 01:30",
+          "zone": "America/Denver",
+          "utc_offset": "UTC-06:00",
+          "utc": "2024-11-03T07:30:00Z",
+          "ets": "02:13:32:07:30:00",
+          "dst_note": "This local time happens twice because the clocks go back; the first occurrence was used."
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "7dc718d3b7e2ac851dbb5135b3318b30b01d0b48517cd36d7865a4c2cf446bd1",
+      "latency_ms": 155,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.49
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.62
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 3,
+      "state": {
+        "entered": {
+          "date": "2024-07-04",
+          "time": "12:00",
+          "place": "Phoenix, United States"
+        },
+        "shown": {
+          "local_time": "2024-07-04 12:00",
+          "zone": "America/Phoenix",
+          "utc_offset": "UTC-07:00",
+          "utc": "2024-07-04T19:00:00Z",
+          "ets": "02:12:43:31:00:00",
+          "dst_note": "none"
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "e5422c875a8125adea245bbf1ddd14a0f81db02cc1b9e64e4fe1fcae6e359086",
+      "latency_ms": 158,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.96
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 4,
+      "state": {
+        "entered": {
+          "date": "2024-03-10",
+          "time": "00:00",
+          "place": "Kathmandu, Nepal"
+        },
+        "shown": {
+          "local_time": "2024-03-10 00:00",
+          "zone": "Asia/Kathmandu",
+          "utc_offset": "UTC+05:45",
+          "utc": "2024-03-09T18:15:00Z",
+          "ets": "02:11:56:42:15:00",
+          "dst_note": "none"
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "0601162991252d1ffb9b52ea90d0d72d26b4050ca1d9e7ea528feef7d153fbe4",
+      "latency_ms": 244,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.98
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.98
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 5,
+      "state": {
+        "entered": {
+          "date": "2024-01-15",
+          "time": "12:00",
+          "place": "Lord Howe Island, Australia"
+        },
+        "shown": {
+          "local_time": "2024-01-15 12:00",
+          "zone": "Australia/Lord_Howe",
+          "utc_offset": "UTC+11:00",
+          "utc": "2024-01-15T01:00:00Z",
+          "ets": "02:11:34:49:00:00",
+          "dst_note": "none"
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "b7164e9118e3c26ad72e7e0f85c20003f0698bf5d3a7208847cb7ada328aa5d1",
+      "latency_ms": 156,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.55
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.44
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 6,
+      "state": {
+        "entered": {
+          "date": "2024-12-25",
+          "time": "09:00",
+          "place": "St. John's, Canada"
+        },
+        "shown": {
+          "local_time": "2024-12-25 09:00",
+          "zone": "America/St_Johns",
+          "utc_offset": "UTC-03:30",
+          "utc": "2024-12-25T12:30:00Z",
+          "ets": "02:13:53:00:30:00",
+          "dst_note": "none"
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "2c3a712e5e3eb5afe0cee7277d858ba5c4d688a60d7e6f62e82262c9ca1fda63",
+      "latency_ms": 158,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.96
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.97
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 7,
+      "state": {
+        "entered": {
+          "date": "2024-03-31",
+          "time": "01:30",
+          "place": "London, United Kingdom"
+        },
+        "shown": {
+          "local_time": "2024-03-31 02:30",
+          "zone": "Europe/London",
+          "utc_offset": "UTC+01:00",
+          "utc": "2024-03-31T01:30:00Z",
+          "ets": "02:12:05:13:30:00",
+          "dst_note": "This local time doesn't exist because the clocks go forward; it was read as the time just after the change."
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "f39391dd86fb648d33f1a59e85a44df6ffd3f6df5b5def29c1928fc0395ce102",
+      "latency_ms": 167,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.89
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.56
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 8,
+      "state": {
+        "entered": {
+          "date": "2024-06-01",
+          "time": "08:00",
+          "place": "Apia, Samoa"
+        },
+        "shown": {
+          "local_time": "2024-06-01 08:00",
+          "zone": "Pacific/Apia",
+          "utc_offset": "UTC+13:00",
+          "utc": "2024-05-31T19:00:00Z",
+          "ets": "02:12:29:55:00:00",
+          "dst_note": "none"
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "a908bc4ba88c569cecbd61e6d82ea4a220e2b96329da3886e3c5c06da15b657b",
+      "latency_ms": 159,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.95
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.95
+        }
+      }
+    },
+    {
+      "kind": "case",
+      "index": 9,
+      "state": {
+        "entered": {
+          "date": "2024-06-01",
+          "time": "08:00",
+          "place": "Tehran, Iran"
+        },
+        "shown": {
+          "local_time": "2024-06-01 08:00",
+          "zone": "Asia/Tehran",
+          "utc_offset": "UTC+03:30",
+          "utc": "2024-06-01T04:30:00Z",
+          "ets": "02:12:30:04:30:00",
+          "dst_note": "none"
+        }
+      },
+      "questions": {
+        "offset_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.utc_offset` the UTC offset that was in force in `entered.place` at `shown.local_time` on that date, taking daylight saving time into account?"
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "instructions": "Is `shown.dst_note` right for that place and moment? \"none\" is right only when that local time occurred exactly once there; a note is right only when it correctly says whether the clocks went forward or back at that time."
+        }
+      },
+      "state_sha256": "8d6101886fd146d63996f7b9885751f07ad1c466de8634eff84933652338f003",
+      "latency_ms": 154,
+      "answers": {
+        "offset_correct": {
+          "type": "noul",
+          "noul": 0.97
+        },
+        "dst_note_correct": {
+          "type": "noul",
+          "noul": 0.97
+        }
+      }
+    }
+  ],
+  "usage": {
+    "input_tokens": 34924,
+    "output_tokens": 4212
+  }
+}

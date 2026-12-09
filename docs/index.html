@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base-60 Time Converter | Earth Temporal Standard</title>
+<meta name="description" content="Convert any date, time and place into Earth Temporal Standard (ETS) time: seconds, minutes and hours continued in base 60 as cyclets, tempora and generations.">
+<link rel="canonical" href="https://snapsynapse.github.io/earth-temporal-standard/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#14365d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Base-60 Time Converter">
+<meta property="og:description" content="Any date, time and place, in Earth Temporal Standard base-60 time.">
+<meta property="og:url" content="https://snapsynapse.github.io/earth-temporal-standard/">
+<meta property="og:image" content="https://snapsynapse.github.io/earth-temporal-standard/imgs/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to converter</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="./" aria-label="Earth Temporal Standard home"><span class="brand-mark" aria-hidden="true">60</span> Earth Temporal Standard</a>
+    <nav aria-label="Tools">
+      <ul class="nav">
+        <li><a href="./" aria-current="page">Converter</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="title-band">
+  <div class="wrap">
+    <h1>Base-60 Time Converter</h1>
+    <p class="lede">Turn any date, time and place into ETS time: the same base-60 count as seconds, minutes and hours, carried on past the hour.</p>
+  </div>
+</div>
+
+<div class="wrap layout">
+  <div class="primary">
+    <section class="card" aria-labelledby="now-heading">
+      <h2 id="now-heading" class="card-title">Current ETS time</h2>
+      <div class="digits big" id="now-digits" aria-hidden="true"></div>
+      <p class="mono now-text"><span class="visually-hidden">ETS now: </span><span id="now-ets"></span></p>
+      <p class="muted" id="now-local"></p>
+    </section>
+
+    <section class="card" aria-labelledby="convert-heading">
+      <h2 id="convert-heading" class="card-title">Convert a date and time</h2>
+      <form id="convert-form" class="form" novalidate>
+        <div class="field">
+          <label for="date">Date</label>
+          <input id="date" name="date" type="date" min="0001-01-01" max="9999-12-31" required>
+        </div>
+        <div class="field">
+          <label for="time">Time</label>
+          <input id="time" name="time" type="time" step="1">
+        </div>
+        <div class="field field-wide">
+          <label for="place">Place</label>
+          <input id="place" name="place" list="places" autocomplete="off" spellcheck="false" aria-describedby="place-hint form-error" required>
+          <datalist id="places"></datalist>
+          <p id="place-hint" class="hint">A city, or an IANA time zone such as Asia/Kathmandu.</p>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Convert</button>
+          <button type="button" class="btn" id="use-now">Use current time</button>
+        </div>
+        <p id="form-error" class="error" role="alert" hidden></p>
+      </form>
+    </section>
+
+    <section class="card result" id="result" aria-labelledby="result-heading" aria-live="polite" hidden>
+      <h2 id="result-heading" class="card-title">Result</h2>
+      <div class="digits big" id="result-digits" aria-hidden="true"></div>
+      <p class="mono result-value"><span class="visually-hidden">ETS: </span><span id="result-ets"></span></p>
+      <p class="note" id="result-note" hidden></p>
+      <table class="facts">
+        <caption class="visually-hidden">Conversion details</caption>
+        <tbody>
+          <tr><th scope="row">Local time</th><td id="r-local"></td></tr>
+          <tr><th scope="row">Place</th><td id="r-place"></td></tr>
+          <tr><th scope="row">UTC offset</th><td id="r-offset"></td></tr>
+          <tr><th scope="row">UTC</th><td id="r-utc"></td></tr>
+          <tr><th scope="row">Seconds since 1970-01-01 UTC</th><td id="r-posix" class="mono"></td></tr>
+          <tr><th scope="row">In words</th><td id="r-words"></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <aside class="secondary" aria-label="About ETS">
+    <section class="card">
+      <h2 class="card-title">How to read it</h2>
+      <table class="units">
+        <caption class="visually-hidden">ETS places, largest first</caption>
+        <thead><tr><th scope="col">Place</th><th scope="col">Unit</th><th scope="col">Size</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">GG</td><td>generation</td><td>60 tempora, 9,000 days (about 24.6 years)</td></tr>
+          <tr><td class="mono">TT</td><td>tempora</td><td>60 cyclets, 150 days</td></tr>
+          <tr><td class="mono">CC</td><td>cyclet</td><td>60 hours, 2.5 days</td></tr>
+          <tr><td class="mono">HH</td><td>hour</td><td>60 minutes</td></tr>
+          <tr><td class="mono">MM</td><td>minute</td><td>60 seconds</td></tr>
+          <tr><td class="mono">SS</td><td>second</td><td>1 second</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">Each place runs 00 to 59. Larger places keep going at ×60 without names.</p>
+    </section>
+    <section class="card">
+      <h2 class="card-title">What the number counts</h2>
+      <p>An ETS timestamp counts whole seconds since 1970-01-01 00:00:00 UTC, the same day zero computers use. Like computer clocks, it skips leap seconds. The place you choose only decides which instant your local date and time mean; the ETS value has no time zone.</p>
+      <p>Background: <a href="https://sam-rogers.com/quit-screwing-with-time">Quit Screwing with Time</a>.</p>
+    </section>
+  </aside>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Earth Temporal Standard converter v0.1. Runs entirely in your browser; nothing is sent anywhere. Time zone rules come from your browser's time zone database.</p>
+  </div>
+</footer>
+<noscript><p class="wrap error">This converter needs JavaScript to run.</p></noscript>
+</body>
+</html>

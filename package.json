@@ -1,0 +1,22 @@
+{
+  "name": "earth-temporal-standard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Earth Temporal Standard (ETS) base-60 time converter: reference Python converter and static web page.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/ && python3 -m unittest test_ets.py",
+    "check": "node scripts/check.mjs",
+    "check:browser": "node scripts/check.mjs --browser",
+    "e2e": "node scripts/e2e.mjs",
+    "a11y": "node scripts/a11y.mjs",
+    "fixtures": "python3 scripts/gen_fixtures.py",
+    "jev:dry-run": "node scripts/jev-validate.mjs --dry-run",
+    "jev:check": "node scripts/jev-validate.mjs --check",
+    "jev:report": "node scripts/jev-validate.mjs --report",
+    "jev:eval": "node scripts/jev-eval.mjs"
+  }
+}
