@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -12,30 +13,47 @@ jobs:
   hermetic:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
-          node-version: 22
-      - uses: actions/setup-python@v5
+          node-version: '22'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.12"
+          python-version: '3.12'
       - run: node scripts/check.mjs
 
   browser:
     runs-on: ubuntu-latest
     needs: hermetic
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
-          node-version: 22
+          node-version: '22'
       # Ubuntu 24.04 blocks the unprivileged user namespaces Chrome's sandbox
       # needs. Allow them on this throwaway runner rather than running Chrome
       # with --no-sandbox.
       - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
       - run: npm install --no-save --no-audit --no-fund puppeteer@25.16.0
       - run: node scripts/e2e.mjs
+
+  accessibility:
+    runs-on: ubuntu-latest
+    needs: hermetic
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      # Portfolio bar: no critical or serious axe findings (fail-on major).
+      - uses: snapsynapse/skill-a11y-audit/.github/actions/scan@beaa4e3e161e064940dca806fe83576b3074e80c # v3.4.1
+        with:
+          serve-path: docs
+          port: '8088'
+          urls: http://127.0.0.1:8088/,http://127.0.0.1:8088/404.html
+          fail-on: major
+          output: artifacts/a11y-scan.json

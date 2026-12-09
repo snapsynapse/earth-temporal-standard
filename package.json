@@ -5,10 +5,10 @@
   "description": "Earth Temporal Standard (ETS) base-60 time converter: reference Python converter and static web page.",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
-    "test": "node --test tests/ && python3 -m unittest test_ets.py",
+    "test": "node --test tests/*.test.mjs && python3 -m unittest test_ets.py",
     "check": "node scripts/check.mjs",
     "check:browser": "node scripts/check.mjs --browser",
     "e2e": "node scripts/e2e.mjs",

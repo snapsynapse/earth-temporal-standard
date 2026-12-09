@@ -44,6 +44,7 @@ None. `~/Git/agentic-time` (human time bands for agent interfaces) is the lead p
 - Medium corrections: `medium-corrections.md`, applied by hand by Sam.
 - Sync and publish the corrected post to sam-rogers.com (source of truth: the LocalBrain vault, `2_Writing/sam-rogers.com/Blog/quit-screwing-with-time.md`).
 - `drafts/` is leftover whitepaper prep. Disposition not yet decided.
+- Upload `imgs/og.png` as the GitHub social preview (Settings, General). GitHub has no API for it.
 
 ## Changelog
 

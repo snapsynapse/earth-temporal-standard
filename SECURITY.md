@@ -8,4 +8,4 @@ The converter page is static HTML, CSS and JavaScript. It makes no network reque
 
 ## Reporting
 
-Report a vulnerability privately through GitHub's "Report a vulnerability" link on this repository's Security tab. Please don't open a public issue for security reports.
+While this repository is private, report a vulnerability in the served page privately to the maintainer through https://github.com/snapsynapse. Once the repository is public, use the "Report a vulnerability" link on its Security tab. Please don't disclose security reports publicly.

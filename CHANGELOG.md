@@ -4,6 +4,12 @@ All notable changes to this project are recorded here. Format: [Keep a Changelog
 
 ## [Unreleased]
 
+### Changed
+
+- CI runs on Node 22: test files are passed explicitly, actions are pinned by SHA, and an accessibility job runs the published a11y scan Action (no critical or serious findings).
+- robots.txt lists explicit crawler allows, matching the portfolio default.
+- SECURITY.md reporting route fits a private repository.
+
 ## [0.1.0] - 2026-12-08
 
 ### Added
