@@ -47,6 +47,11 @@ None. `~/Git/agentic-time` (human time bands for agent interfaces) is the lead p
 
 ## Changelog
 
+### 2026-12-08: repository public
+
+- Made public after the license was added. History was checked for secrets first; commits use the GitHub noreply address. Private vulnerability reporting is enabled.
+- GitHub reports the license as NOASSERTION because of the scope footer after the MIT text, the same as graceful-boundaries and hardguard25. Accepted.
+
 ### 2026-12-08: split license and citation
 
 - Code under MIT (`LICENSE`); the standard, documentation, page text and images under CC BY 4.0 (`LICENSE-SPEC`). NC rejected: it adds no credit and deters reuse.
