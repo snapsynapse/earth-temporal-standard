@@ -1,5 +1,7 @@
 # INTENT
 
+Project status: WIP (repostatus.org), as of 2026-12-10.
+
 Scope: Earth Temporal Standard (ETS). Project-level decisions only.
 
 ## What this is

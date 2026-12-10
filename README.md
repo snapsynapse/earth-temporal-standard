@@ -1,5 +1,7 @@
 # Earth Temporal Standard (ETS)
 
+[![Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
+
 Base-60 time: seconds, minutes and hours, with the same ×60 ladder continued past the hour.
 
 | Place | Unit | Size |
